@@ -32,6 +32,9 @@ public class array{
         System.out.println(Arrays.toString(d));
         int p = Arrays.binarySearch(d, 4.12);
         System.out.print(p);
+        char[] cc = new char[10];
+        for(char c: cc) System.out.print(c);
+        sc.close();
     }
 
 }
